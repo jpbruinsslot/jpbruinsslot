@@ -26,8 +26,6 @@ Here are some of the open-source projects I've designed, built, and maintain:
 
 #### 🖥️ Terminal Applications & TUIs
 
-- **[mdex](https://github.com/jpbruinsslot/mdex)** - A static site generator
-  that converts Markdown to HTML, written in Go.
 - **[micmon](https://github.com/jpbruinsslot/micmon)** - A tiny, always-on-top
   Linux widget for microphone status, written in Rust.
 - **[resume](https://github.com/jpbruinsslot/resume)** - Create an online resume
@@ -41,9 +39,9 @@ Here are some of the open-source projects I've designed, built, and maintain:
 
 - **[profile-python-docker](https://github.com/jpbruinsslot/profile-python-docker)** - Utilities and scripts to profile Python applications inside a Docker
     container.
-- **[rust-by-example](https://github.com/jpbruinsslot/rust-by-example)** - Code
-  examples and exercise companions for rustbyexample.io, introducing the Rust
-  language.
+- **[rust-by-example](https://github.com/jpbruinsslot/rust-by-example)** - The
+  code examples behind [rustbyexample.io](https://rustbyexample.io), an
+  introduction to Rust in 41 topics, from the basics to concurrency and async.
 - **[rust-lab](https://github.com/jpbruinsslot/rust-lab)** - A personal "Rust
   Lab" environment for experimenting with, running, and debugging Rust code.
 - **[webserver-c](https://github.com/jpbruinsslot/webserver-c)** - A simple HTTP
@@ -53,28 +51,53 @@ Here are some of the open-source projects I've designed, built, and maintain:
 
 - **[anki-md](https://github.com/jpbruinsslot/anki-md)** - A Markdown to Anki
   flashcards converter, written in Go.
-- **[dot](https://github.com/jpbruinsslot/dot)** - A simple dotfiles tracking
-  utility built in Go.
-- **[paginator](https://github.com/jpbruinsslot/paginator)** - A helper library
-  to create paginated views for JSON APIs in Go using Gorm.
+- **[mdex](https://github.com/jpbruinsslot/mdex)** - A static site generator
+  that converts Markdown to HTML, written in Go.
 - **[template](https://github.com/jpbruinsslot/template)** - Support for using
   environment variables and `.env` files inside Go templates.
 - **[unfurl.nvim](https://github.com/jpbruinsslot/unfurl.nvim)** - A Neovim
   plugin to automatically create Markdown links from URLs, written in Lua.
 
+#### 🗄️ Archived
+
+No longer maintained, but still available for reference:
+
+- **[docker-django](https://github.com/jpbruinsslot/docker-django)** - A project
+  to get you started with Docker and Django.
+- **[dot](https://github.com/jpbruinsslot/dot)** - A simple dotfiles tracking
+  utility built in Go.
+- **[engage](https://github.com/jpbruinsslot/engage)** - Create command line
+  applications with a config file, written in Go.
+- **[guake-colors-monokai](https://github.com/jpbruinsslot/guake-colors-monokai)** -
+  A Monokai theme for the Guake terminal.
+- **[minimal-django](https://github.com/jpbruinsslot/minimal-django)** - A
+  minimal Django REST API set up as a microservice.
+- **[paginator](https://github.com/jpbruinsslot/paginator)** - A helper library
+  to create paginated views for JSON APIs in Go using Gorm.
+
 ### 🤝 Open Source Contributions
 
 Some of the projects I've contributed code and fixes to include:
 
-- **[minvws](https://github.com/minvws)** - Contributed to multiple open-source
-  repositories and packages under the Dutch Ministry of Health, Welfare and
-  Sport, focusing on CI/CD workflows, dependency management, workspace
-  configurations, and framework upgrades.
+- **[minvws](https://github.com/minvws)** - Contributed to 20+ open-source
+  repositories under the Dutch Ministry of Health, Welfare and Sport, including
+  GitHub Actions, PHP/Laravel packages and documentation tooling. Work includes
+  shared repository standards, CI/CD, dependency security and framework upgrades.
 - **[minvws/nl-rdo-manon](https://github.com/minvws/nl-rdo-manon)** -
-  Contributed extensively, designing and building the visual regression testing
-  suite, setting up and implementing the documentation site and automated
-  publishing pipeline, implementing key features like theme color variants and
-  multi-color icon mapping, and optimizing monorepo dependencies and CI/CD.
+  Contributed extensively to this accessible design framework: built the visual
+  regression testing suite, documentation site and publishing pipeline, added
+  theme color variants and multi-color icon mapping, reworked how themes are
+  imported with Sass, introduced a browser support policy, and helped maintain
+  releases, dependencies and CI/CD.
+- **[minvws/irealisatie-dashboard](https://github.com/minvws/irealisatie-dashboard)** -
+  Set up and built most of this self-provisioning Grafana platform, with
+  dashboards for repository activity, dependency updates and security alerts
+  across the organization's GitHub repositories.
+- **Manon Sphinx themes**
+  ([iCore Open](https://github.com/minvws/manon-icore-open-sphinx-theme),
+  [Rijkshuisstijl 2008](https://github.com/minvws/manon-rijkshuisstijl-2008-sphinx-theme)) -
+  Main contributor to two Sphinx documentation themes built on Manon, including
+  search fixes and PyPI publishing with verified provenance.
 - **[SSC-ICT-Innovatie/nl-kat-coordination](https://github.com/SSC-ICT-Innovatie/nl-kat-coordination)**
   (OpenKAT) - Contributed to this security status and vulnerability monitoring
   orchestration platform, written in Python.
